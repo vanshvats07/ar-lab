@@ -202,7 +202,7 @@
 //                 >
 //                   ✕ Ammeter in Parallel
 //                 </button>
-//                 <button
+//                 <button type="button"
 //                   onClick={() => onSetPreset('voltmeter_series')}
 //                   className="px-2 py-1.5 rounded-lg bg-amber-950/40 hover:bg-amber-900/60 border border-amber-500/30 text-amber-300 text-[11px] font-medium text-left transition-all"
 //                 >
