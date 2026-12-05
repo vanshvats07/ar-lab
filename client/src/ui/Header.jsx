@@ -75,7 +75,7 @@ export function Header({
       {/* Action Controls & Badges */}
       <div className="flex items-center gap-1.5 sm:gap-2">
         {/* AR Mode Trigger */}
-        <button
+        <button type="button"
           onClick={onStartAR}
           title="Start WebXR AR on Mobile"
           className="flex items-center gap-1.5 px-2.5 py-1.5 bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white rounded-lg text-xs font-semibold shadow-md shadow-cyan-500/20 transition-all active:scale-95"
