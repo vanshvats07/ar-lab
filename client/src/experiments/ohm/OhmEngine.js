@@ -69,6 +69,7 @@ export class OhmEngine {
     }
   }
 
+  /** Disconnect two circuit terminals. */
   disconnect(nodeA, nodeB) {
     this.connections = this.connections.filter(
       ([a, b]) => !((a === nodeA && b === nodeB) || (a === nodeB && b === nodeA))
