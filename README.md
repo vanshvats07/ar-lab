@@ -205,3 +205,4 @@ npm run dev
 - Voltage and resistance inputs are constrained inside the Ohm engine.
 - The measured resistance is derived from recorded voltage and current.
 - Reading timestamps are generated for each observation point.
+- The pendulum engine uses RK4 integration for stable motion.
