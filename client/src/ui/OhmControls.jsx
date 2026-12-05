@@ -237,7 +237,7 @@
 //           <div className="space-y-3">
 //             <div className="flex items-center justify-between">
 //               <span className="text-xs font-semibold text-slate-300">Observation Table</span>
-//               <button
+//               <button type="button"
 //                 onClick={onRecordReading}
 //                 disabled={mistakes.openCircuit || mistakes.shortCircuit}
 //                 className="px-2.5 py-1 bg-cyan-600 hover:bg-cyan-500 disabled:opacity-50 text-white rounded-lg text-xs font-semibold shadow-md flex items-center gap-1 transition-all"
