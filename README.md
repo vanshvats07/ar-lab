@@ -206,3 +206,4 @@ npm run dev
 - The measured resistance is derived from recorded voltage and current.
 - Reading timestamps are generated for each observation point.
 - The pendulum engine uses RK4 integration for stable motion.
+- The pendulum integration timestep is capped to limit instability.
