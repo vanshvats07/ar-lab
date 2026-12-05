@@ -69,7 +69,7 @@
 //           <span>Data ({state.readings.length}/5)</span>
 //         </button>
 
-//         <button
+//         <button type="button"
 //           onClick={() => setActiveTab('graph')}
 //           className={`flex-1 py-1.5 text-xs font-semibold rounded-lg transition-all flex items-center justify-center gap-1 ${
 //             activeTab === 'graph'
