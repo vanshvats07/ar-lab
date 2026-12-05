@@ -208,7 +208,7 @@
 //                 >
 //                   ✕ Voltmeter in Series
 //                 </button>
-//                 <button
+//                 <button type="button"
 //                   onClick={() => onSetPreset('short_circuit')}
 //                   className="px-2 py-1.5 rounded-lg bg-red-950/40 hover:bg-red-900/60 border border-red-500/30 text-red-300 text-[11px] font-medium text-left transition-all"
 //                 >
