@@ -224,3 +224,4 @@ npm run dev
 - Gemini configuration is detected through the backend health route.
 - Missing Gemini credentials automatically preserve offline behavior.
 - Environment values are loaded by the server dotenv configuration.
+- CORS is enabled for local client and server development.
