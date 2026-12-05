@@ -114,6 +114,7 @@ export class PendulumEngine {
     return T0 * (1 + (1 / 16) * Math.pow(theta0, 2));
   }
 
+  /** Advance the pendulum using RK4 integration. */
   update(currentTime) {
     if (!this.isRunning) return { theta: this.theta, omega: this.omega };
 
