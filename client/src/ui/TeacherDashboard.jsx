@@ -79,7 +79,7 @@ export function TeacherDashboard({ isOpen, onClose }) {
           </div>
 
           <div className="flex items-center gap-2">
-            <button
+            <button type="button"
               onClick={downloadCSV}
               className="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-500 text-white rounded-lg text-xs font-semibold flex items-center gap-1.5 shadow-sm transition-all"
             >
