@@ -292,7 +292,7 @@
 //         )}
 
 //         {/* Final Report Generation Button */}
-//         <button
+//         <button type="button"
 //           onClick={onGenerateReport}
 //           className="w-full py-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white rounded-xl text-xs font-bold shadow-lg shadow-blue-500/25 flex items-center justify-center gap-2 transition-all active:scale-98"
 //         >
