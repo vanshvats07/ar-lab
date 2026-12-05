@@ -227,3 +227,4 @@ npm run dev
 - CORS is enabled for local client and server development.
 - JSON request bodies are limited to support report payloads.
 - Service worker updates should be checked during PWA validation.
+- Responsive UI styles should remain usable on compact mobile screens.
