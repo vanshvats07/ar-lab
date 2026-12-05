@@ -262,6 +262,7 @@ export class OhmEngine {
     return this.getState();
   }
 
+  /** Record the current valid observation point. */
   recordReading() {
     if (this.mistakes.openCircuit || this.mistakes.shortCircuit || this.mistakes.ammeterInParallel) {
       return { success: false, reason: 'Circuit is not properly connected or in error state.' };
