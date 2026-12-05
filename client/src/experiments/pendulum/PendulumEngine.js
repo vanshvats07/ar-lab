@@ -87,6 +87,7 @@ export class PendulumEngine {
     this.isRunning = false;
   }
 
+  /** Restore the pendulum initial state. */
   reset() {
     this.isRunning = false;
     this.theta = this.initialAngleRad;
