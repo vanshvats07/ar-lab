@@ -43,6 +43,7 @@ export class OhmEngine {
     this.solveCircuit();
   }
 
+  /** Set and validate the circuit resistance. */
   setResistance(r) {
     this.resistance = Math.max(1.0, Math.min(500.0, Number(r)));
     this.solveCircuit();
