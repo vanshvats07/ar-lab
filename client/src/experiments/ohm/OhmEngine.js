@@ -84,6 +84,7 @@ export class OhmEngine {
   }
 
   // Set preset wiring configuration for easy 1-click student or preset setup
+  /** Apply a named wiring configuration preset. */
   setWiringPreset(presetType) {
     this.connections = [];
     switch (presetType) {
