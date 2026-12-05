@@ -151,7 +151,7 @@ export function TutorPanel({
                 <AlertTriangle className="w-3 h-3 text-rose-400" /> Issue
               </span>
             )}
-            <button className="text-slate-400 hover:text-white p-1">
+            <button type="button" className="text-slate-400 hover:text-white p-1">
               {isOpen ? <ChevronDown className="w-4 h-4" /> : <ChevronUp className="w-4 h-4" />}
             </button>
           </div>
