@@ -195,3 +195,4 @@ npm run dev
 ## Engineering Notes
 - The client is served independently through Vite on port 3000.
 - The Express API listens on port 5000 by default.
+- Production builds are generated inside the client build directory.
