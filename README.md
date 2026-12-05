@@ -218,3 +218,4 @@ npm run dev
 - Report generation combines experiment readings with mistake history.
 - Canvas graphs can be embedded in generated PDF reports.
 - Class dashboards summarize scores, mistakes, and student counts.
+- Teacher exports provide CSV files for spreadsheet use.
