@@ -99,7 +99,7 @@ export function Header({
         </button>
 
         {/* Language Toggle */}
-        <button
+        <button type="button"
           onClick={() => setLanguage(language === 'en' ? 'hi' : 'en')}
           title="Switch Language (English / हिन्दी)"
           className="px-2 py-1 glass-pill text-xs font-medium text-slate-200 hover:text-white flex items-center gap-1 rounded-lg"
