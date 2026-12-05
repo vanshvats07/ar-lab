@@ -220,3 +220,4 @@ npm run dev
 - Class dashboards summarize scores, mistakes, and student counts.
 - Teacher exports provide CSV files for spreadsheet use.
 - Attempts are posted to the local API or database service.
+- The default offline database avoids external setup requirements.
