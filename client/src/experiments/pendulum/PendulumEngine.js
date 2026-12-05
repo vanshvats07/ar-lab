@@ -62,6 +62,7 @@ export class PendulumEngine {
     }
   }
 
+  /** Set the initial pendulum release angle. */
   setReleaseAngle(degrees) {
     this.initialAngleRad = (degrees * Math.PI) / 180;
     if (Math.abs(degrees) > 15) {
