@@ -223,3 +223,4 @@ npm run dev
 - The default offline database avoids external setup requirements.
 - Gemini configuration is detected through the backend health route.
 - Missing Gemini credentials automatically preserve offline behavior.
+- Environment values are loaded by the server dotenv configuration.
