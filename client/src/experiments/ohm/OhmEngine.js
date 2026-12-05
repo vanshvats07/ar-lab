@@ -49,6 +49,7 @@ export class OhmEngine {
     this.solveCircuit();
   }
 
+  /** Toggle or explicitly set the switch state. */
   toggleSwitch(closed) {
     this.isSwitchClosed = typeof closed === 'boolean' ? closed : !this.isSwitchClosed;
     this.solveCircuit();
