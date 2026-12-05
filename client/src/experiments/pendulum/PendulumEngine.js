@@ -155,6 +155,7 @@ export class PendulumEngine {
     };
   }
 
+  /** Evaluate a stopwatch reading and detect timing mistakes. */
   evaluateStopwatchReading(measuredTime10, recordedOscillations = 10) {
     const theoretical10 = this.getTheoreticalPeriod() * 10;
     const timeForOne = measuredTime10 / recordedOscillations;
