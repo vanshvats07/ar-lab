@@ -214,7 +214,7 @@
 //                 >
 //                   ✕ Direct Short Circuit
 //                 </button>
-//                 <button
+//                 <button type="button"
 //                   onClick={() => onSetPreset('reverse_polarity')}
 //                   className="px-2 py-1.5 rounded-lg bg-purple-950/40 hover:bg-purple-900/60 border border-purple-500/30 text-purple-300 text-[11px] font-medium text-left transition-all"
 //                 >
