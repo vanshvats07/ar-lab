@@ -7,7 +7,7 @@ export function StudentProfileModal({ isOpen, onClose, attempts = [], studentSco
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md">
       <div className="relative w-full max-w-lg glass-panel rounded-2xl p-6 border border-white/15 text-slate-100 shadow-2xl max-h-[90vh] flex flex-col overflow-hidden">
-        <button
+        <button type="button"
           onClick={onClose}
           className="absolute top-4 right-4 text-slate-400 hover:text-white p-1 rounded-lg glass-pill transition-colors"
         >
