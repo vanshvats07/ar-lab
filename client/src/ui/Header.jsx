@@ -59,7 +59,7 @@ export function Header({
           >
             ⚡ Ohm's Law
           </button>
-          <button
+          <button type="button"
             onClick={() => setActiveExperiment('pendulum')}
             className={`px-2.5 py-1 text-xs font-medium rounded-md transition-all ${
               activeExperiment === 'pendulum'
