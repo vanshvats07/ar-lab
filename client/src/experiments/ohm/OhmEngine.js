@@ -152,6 +152,7 @@ export class OhmEngine {
   }
 
   // Graph traversal to check network connectivity
+  /** Check whether two nodes are connected in the circuit. */
   isConnected(nodeStart, nodeEnd, visited = new Set(), excludedNodes = new Set()) {
     if (nodeStart === nodeEnd) return true;
     visited.add(nodeStart);
