@@ -314,7 +314,7 @@ export function ReportModal({
             Saved to Firestore &amp; Student Portfolio
           </div>
 
-          <button
+          <button type="button"
             onClick={exportPDF}
             disabled={isExporting}
             className="px-4 py-2 bg-gradient-to-r from-cyan-600 to-blue-600 hover:from-cyan-500 hover:to-blue-500 text-white rounded-xl text-xs font-bold shadow-lg shadow-cyan-500/25 flex items-center gap-2 transition-all active:scale-95"
