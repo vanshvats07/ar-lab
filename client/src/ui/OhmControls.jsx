@@ -220,7 +220,7 @@
 //                 >
 //                   ✕ Reverse Polarity
 //                 </button>
-//                 <button
+//                 <button type="button"
 //                   onClick={onClearWires}
 //                   className="px-2 py-1.5 rounded-lg glass-pill text-slate-400 hover:text-white text-[11px] font-medium text-left transition-all flex items-center justify-between"
 //                 >
