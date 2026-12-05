@@ -229,3 +229,4 @@ npm run dev
 - Service worker updates should be checked during PWA validation.
 - Responsive UI styles should remain usable on compact mobile screens.
 - WebGL resources are disposed when experiment scenes are replaced.
+- Keep physics constants synchronized across engines and graph labels.
