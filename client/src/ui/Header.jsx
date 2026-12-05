@@ -86,7 +86,7 @@ export function Header({
         </button>
 
         {/* Stereo Cardboard Toggle */}
-        <button
+        <button type="button"
           onClick={onToggleStereo}
           title="Toggle Cardboard VR Split-Screen"
           className={`p-1.5 rounded-lg border text-xs transition-all ${
