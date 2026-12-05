@@ -201,3 +201,4 @@ npm run dev
 - Desktop browsers fall back to orbit controls when AR is unavailable.
 - The Ohm engine evaluates circuit topology in real time.
 - Direct shorts and open circuits are treated as explicit mistake states.
+- Ammeter and voltmeter wiring presets demonstrate common errors.
