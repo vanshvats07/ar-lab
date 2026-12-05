@@ -132,7 +132,7 @@
 //                 />
 //                 <span className="text-xs font-medium text-slate-200">Knife Switch</span>
 //               </div>
-//               <button
+//               <button type="button"
 //                 onClick={onToggleSwitch}
 //                 className={`px-3 py-1 rounded-lg text-xs font-bold transition-all ${
 //                   state.isSwitchClosed
