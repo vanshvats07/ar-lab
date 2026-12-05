@@ -122,7 +122,7 @@ export function Header({
         </button>
 
         {/* Device Compatibility Check */}
-        <button
+        <button type="button"
           onClick={onOpenDeviceCheck}
           title="Device Compatibility Check"
           className="p-1.5 glass-pill text-slate-300 hover:text-white rounded-lg hidden sm:flex"
