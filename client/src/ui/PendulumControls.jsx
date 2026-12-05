@@ -262,7 +262,7 @@ export function PendulumControls({
             {/* Simulation Play / Pause / Reset Controls */}
             <div className="flex items-center gap-2 pt-1">
               {isSimRunning ? (
-                <button
+                <button type="button"
                   onClick={onPauseSimulation}
                   className="flex-1 py-2 rounded-xl bg-amber-600 hover:bg-amber-500 text-white font-semibold text-xs flex items-center justify-center gap-1.5 transition-all shadow-md"
                 >
