@@ -77,6 +77,7 @@ export class OhmEngine {
     this.solveCircuit();
   }
 
+  /** Remove every circuit connection. */
   clearConnections() {
     this.connections = [];
     this.solveCircuit();
