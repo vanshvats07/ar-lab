@@ -156,7 +156,7 @@ export function DeviceCheckModal({ isOpen, onClose }) {
 
         <div className="p-3 rounded-xl bg-cyan-950/40 border border-cyan-500/20 text-cyan-200 text-xs flex items-center justify-between">
           <span>Target: 30-60 FPS on ~₹10,000 Android phones</span>
-          <button
+          <button type="button"
             onClick={runDiagnostics}
             className="px-2.5 py-1 rounded bg-cyan-600/30 hover:bg-cyan-600/50 text-cyan-100 font-medium text-[11px] border border-cyan-500/40 transition-all flex items-center gap-1"
           >
