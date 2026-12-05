@@ -207,3 +207,4 @@ npm run dev
 - Reading timestamps are generated for each observation point.
 - The pendulum engine uses RK4 integration for stable motion.
 - The pendulum integration timestep is capped to limit instability.
+- Zero-crossing detection derives the simulated oscillation count.
