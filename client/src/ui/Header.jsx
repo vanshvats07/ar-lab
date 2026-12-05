@@ -131,7 +131,7 @@ export function Header({
         </button>
 
         {/* Teacher Dashboard */}
-        <button
+        <button type="button"
           onClick={onOpenTeacher}
           title="Teacher Dashboard"
           className="px-2.5 py-1.5 bg-slate-800/80 hover:bg-slate-700 border border-slate-700 text-slate-200 hover:text-white rounded-lg text-xs font-medium flex items-center gap-1.5 transition-all"
