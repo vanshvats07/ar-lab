@@ -107,6 +107,7 @@ export class PendulumEngine {
 
   // Exact period with first-order correction for finite angle:
   // T ≈ T0 * (1 + 1/16 * θ0²)
+  /** Estimate period with a first-order finite-angle correction. */
   getFiniteAnglePeriod() {
     const T0 = this.getTheoreticalPeriod();
     const theta0 = Math.abs(this.initialAngleRad);
