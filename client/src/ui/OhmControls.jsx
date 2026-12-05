@@ -169,7 +169,7 @@
 //               </div>
 //               <div className="grid grid-cols-5 gap-1">
 //                 {[5, 10, 20, 50, 100].map((val) => (
-//                   <button
+//                   <button type="button"
 //                     key={val}
 //                     onClick={() => onSetResistance(val)}
 //                     className={`py-1 rounded text-[11px] font-mono font-medium transition-all ${
