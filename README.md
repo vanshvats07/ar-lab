@@ -190,3 +190,7 @@ npm run dev
 - **Category:** EdTech / AI for Good / WebXR
 - **Target Audience:** K-12 and College Students on ₹10,000 budget Android smartphones and laptops.
 # ar-lab
+
+
+## Engineering Notes
+- The client is served independently through Vite on port 3000.
