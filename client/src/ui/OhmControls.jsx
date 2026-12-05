@@ -190,7 +190,7 @@
 //                 <Cable className="w-3 h-3 text-cyan-400" /> Circuit Wiring Presets
 //               </div>
 //               <div className="grid grid-cols-2 gap-1.5">
-//                 <button
+//                 <button type="button"
 //                   onClick={() => onSetPreset('correct')}
 //                   className="px-2 py-1.5 rounded-lg bg-emerald-950/40 hover:bg-emerald-900/60 border border-emerald-500/30 text-emerald-300 text-[11px] font-medium text-left transition-all"
 //                 >
