@@ -94,7 +94,7 @@ export function OnboardingModal({ isOpen, onClose, onSelectExperiment }) {
         </div>
 
         <div className="mt-4 text-center">
-          <button
+          <button type="button"
             onClick={onClose}
             className="text-[11px] text-slate-400 hover:text-white underline underline-offset-2 transition-colors"
           >
