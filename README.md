@@ -200,3 +200,4 @@ npm run dev
 - WebXR sessions use the XR manager for browser-specific setup.
 - Desktop browsers fall back to orbit controls when AR is unavailable.
 - The Ohm engine evaluates circuit topology in real time.
+- Direct shorts and open circuits are treated as explicit mistake states.
