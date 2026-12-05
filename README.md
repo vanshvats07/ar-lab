@@ -213,3 +213,4 @@ npm run dev
 - The tutor highlights the component associated with a detected mistake.
 - Tutor hints progress through nudge, explanation, and fix levels.
 - English and Hindi tutor responses are both supported.
+- Browser speech synthesis narrates tutor advice when enabled.
