@@ -128,7 +128,7 @@ export function PendulumControls({
           <span>Apparatus</span>
         </button>
 
-        <button
+        <button type="button"
           onClick={() => setActiveTab('stopwatch')}
           className={`flex-1 py-1.5 text-xs font-semibold rounded-lg transition-all flex items-center justify-center gap-1 ${
             activeTab === 'stopwatch'
