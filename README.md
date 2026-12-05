@@ -203,3 +203,4 @@ npm run dev
 - Direct shorts and open circuits are treated as explicit mistake states.
 - Ammeter and voltmeter wiring presets demonstrate common errors.
 - Voltage and resistance inputs are constrained inside the Ohm engine.
+- The measured resistance is derived from recorded voltage and current.
