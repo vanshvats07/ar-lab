@@ -116,7 +116,7 @@ export function PendulumControls({
     <div className="absolute top-16 left-3 z-30 w-80 max-w-[calc(100vw-1.5rem)] glass-panel rounded-2xl border border-white/15 shadow-2xl overflow-hidden select-none">
       {/* Tab Switcher */}
       <div className="flex border-b border-white/10 bg-slate-900/60 p-1">
-        <button
+        <button type="button"
           onClick={() => setActiveTab('apparatus')}
           className={`flex-1 py-1.5 text-xs font-semibold rounded-lg transition-all flex items-center justify-center gap-1 ${
             activeTab === 'apparatus'
