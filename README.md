@@ -209,3 +209,4 @@ npm run dev
 - The pendulum integration timestep is capped to limit instability.
 - Zero-crossing detection derives the simulated oscillation count.
 - Finite-angle period estimates include a first-order correction.
+- The stopwatch result calculates gravity from the measured period.
