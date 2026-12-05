@@ -49,6 +49,7 @@ export class PendulumEngine {
     }
   }
 
+  /** Set and constrain the pendulum bob mass. */
   setMass(newMass) {
     const prevMass = this.m;
     this.m = Math.max(0.01, Math.min(0.5, newMass));
