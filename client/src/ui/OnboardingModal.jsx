@@ -80,7 +80,7 @@ export function OnboardingModal({ isOpen, onClose, onSelectExperiment }) {
             <span className="text-[10px] text-blue-300 font-normal mt-0.5">V-I Curve &amp; Resistors</span>
           </button>
 
-          <button
+          <button type="button"
             onClick={() => {
               onSelectExperiment('pendulum');
               onClose();
