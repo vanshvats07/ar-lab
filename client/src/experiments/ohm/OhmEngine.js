@@ -37,6 +37,7 @@ export class OhmEngine {
     this.readings = [];
   }
 
+  /** Set and validate the supply voltage. */
   setVoltage(v) {
     this.voltage = Math.max(0.5, Math.min(15.0, Number(v)));
     this.solveCircuit();
