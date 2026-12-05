@@ -216,3 +216,4 @@ npm run dev
 - Browser speech synthesis narrates tutor advice when enabled.
 - Client-side rule feedback keeps the tutor usable without a network.
 - Report generation combines experiment readings with mistake history.
+- Canvas graphs can be embedded in generated PDF reports.
