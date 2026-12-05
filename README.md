@@ -211,3 +211,4 @@ npm run dev
 - Finite-angle period estimates include a first-order correction.
 - The stopwatch result calculates gravity from the measured period.
 - The tutor highlights the component associated with a detected mistake.
+- Tutor hints progress through nudge, explanation, and fix levels.
