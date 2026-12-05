@@ -100,6 +100,7 @@ export class PendulumEngine {
   }
 
   // Theoretical exact period using small angle approximation: T = 2π √(L/g)
+  /** Calculate the small-angle theoretical period. */
   getTheoreticalPeriod() {
     return 2 * Math.PI * Math.sqrt(this.L / this.g);
   }
