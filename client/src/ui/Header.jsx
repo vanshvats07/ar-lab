@@ -141,7 +141,7 @@ export function Header({
         </button>
 
         {/* Student Profile Score */}
-        <button
+        <button type="button"
           onClick={onOpenProfile}
           title="Student Profile & Score History"
           className="flex items-center gap-1 px-2 py-1 bg-blue-950/60 border border-blue-500/30 text-blue-300 rounded-lg text-xs font-mono font-semibold"
