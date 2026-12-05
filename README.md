@@ -230,3 +230,4 @@ npm run dev
 - Responsive UI styles should remain usable on compact mobile screens.
 - WebGL resources are disposed when experiment scenes are replaced.
 - Keep physics constants synchronized across engines and graph labels.
+- Run the build script before shipping client changes.
