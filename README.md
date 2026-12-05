@@ -197,3 +197,4 @@ npm run dev
 - The Express API listens on port 5000 by default.
 - Production builds are generated inside the client build directory.
 - The PWA service worker enables offline asset access after first load.
+- WebXR sessions use the XR manager for browser-specific setup.
