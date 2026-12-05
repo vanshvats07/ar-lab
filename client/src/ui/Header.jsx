@@ -109,7 +109,7 @@ export function Header({
         </button>
 
         {/* Voice Audio Toggle */}
-        <button
+        <button type="button"
           onClick={() => setVoiceEnabled(!voiceEnabled)}
           title="AI Voice Tutor Toggle"
           className={`p-1.5 rounded-lg border text-xs transition-all ${
