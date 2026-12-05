@@ -196,7 +196,7 @@
 //                 >
 //                   ✓ Standard Series
 //                 </button>
-//                 <button
+//                 <button type="button"
 //                   onClick={() => onSetPreset('ammeter_parallel')}
 //                   className="px-2 py-1.5 rounded-lg bg-rose-950/40 hover:bg-rose-900/60 border border-rose-500/30 text-rose-300 text-[11px] font-medium text-left transition-all"
 //                 >
