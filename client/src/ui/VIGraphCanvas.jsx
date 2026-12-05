@@ -142,7 +142,7 @@ export function VIGraphCanvas({ readings = [], theoreticalR = 10, canvasRef }) {
       ref={actualCanvas}
       width={360}
       height={200}
-      className="w-full rounded-xl border border-white/10 shadow-inner bg-slate-900"
+      role="img" aria-label="Voltage versus current graph" className="w-full rounded-xl border border-white/10 shadow-inner bg-slate-900"
     />
   );
 }
