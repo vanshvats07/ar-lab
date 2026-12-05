@@ -76,6 +76,7 @@ export class PendulumEngine {
     }
   }
 
+  /** Start the numerical simulation. */
   start() {
     this.isRunning = true;
     this.lastTime = performance.now();
