@@ -199,3 +199,4 @@ npm run dev
 - The PWA service worker enables offline asset access after first load.
 - WebXR sessions use the XR manager for browser-specific setup.
 - Desktop browsers fall back to orbit controls when AR is unavailable.
+- The Ohm engine evaluates circuit topology in real time.
