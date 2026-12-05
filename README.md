@@ -225,3 +225,4 @@ npm run dev
 - Missing Gemini credentials automatically preserve offline behavior.
 - Environment values are loaded by the server dotenv configuration.
 - CORS is enabled for local client and server development.
+- JSON request bodies are limited to support report payloads.
