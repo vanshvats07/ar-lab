@@ -277,7 +277,7 @@ export function PendulumControls({
                 </button>
               )}
 
-              <button
+              <button type="button"
                 onClick={onResetSimulation}
                 className="p-2 glass-pill text-slate-400 hover:text-white rounded-xl transition-all"
                 title="Reset to Release Position"
