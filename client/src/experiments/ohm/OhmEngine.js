@@ -57,6 +57,7 @@ export class OhmEngine {
   }
 
   // Connect two terminals
+  /** Connect two circuit terminals. */
   connect(nodeA, nodeB) {
     // Prevent duplicate wires
     const exists = this.connections.some(
