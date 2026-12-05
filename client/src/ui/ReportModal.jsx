@@ -283,7 +283,7 @@ export function ReportModal({
                   key={i}
                   className="rounded-xl bg-slate-900/70 border border-white/5 overflow-hidden transition-all"
                 >
-                  <button
+                  <button type="button"
                     onClick={() => toggleViva(i)}
                     className="w-full p-3 text-left font-semibold text-slate-200 flex items-center justify-between hover:bg-white/5"
                   >
