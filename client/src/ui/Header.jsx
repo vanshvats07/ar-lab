@@ -49,7 +49,7 @@ export function Header({
 
         {/* Experiment Tabs */}
         <div className="flex items-center bg-slate-900/80 p-0.5 rounded-lg border border-white/10">
-          <button
+          <button type="button"
             onClick={() => setActiveExperiment('ohm')}
             className={`px-2.5 py-1 text-xs font-medium rounded-md transition-all ${
               activeExperiment === 'ohm'
