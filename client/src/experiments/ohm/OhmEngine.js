@@ -169,6 +169,7 @@ export class OhmEngine {
     return false;
   }
 
+  /** Recalculate measurements and detected mistakes. */
   solveCircuit() {
     // Reset mistakes
     this.mistakes = {
