@@ -211,7 +211,7 @@ export function ReportModal({
             </div>
           </div>
 
-          <button
+          <button type="button"
             onClick={onClose}
             className="text-slate-400 hover:text-white p-1.5 rounded-lg glass-pill transition-colors"
           >
