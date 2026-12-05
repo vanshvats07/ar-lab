@@ -222,3 +222,4 @@ npm run dev
 - Attempts are posted to the local API or database service.
 - The default offline database avoids external setup requirements.
 - Gemini configuration is detected through the backend health route.
+- Missing Gemini credentials automatically preserve offline behavior.
