@@ -219,3 +219,4 @@ npm run dev
 - Canvas graphs can be embedded in generated PDF reports.
 - Class dashboards summarize scores, mistakes, and student counts.
 - Teacher exports provide CSV files for spreadsheet use.
+- Attempts are posted to the local API or database service.
