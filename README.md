@@ -214,3 +214,4 @@ npm run dev
 - Tutor hints progress through nudge, explanation, and fix levels.
 - English and Hindi tutor responses are both supported.
 - Browser speech synthesis narrates tutor advice when enabled.
+- Client-side rule feedback keeps the tutor usable without a network.
