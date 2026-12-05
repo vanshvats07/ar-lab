@@ -217,3 +217,4 @@ npm run dev
 - Client-side rule feedback keeps the tutor usable without a network.
 - Report generation combines experiment readings with mistake history.
 - Canvas graphs can be embedded in generated PDF reports.
+- Class dashboards summarize scores, mistakes, and student counts.
