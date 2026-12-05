@@ -40,6 +40,7 @@ export class PendulumEngine {
     this.lengthHistory = [this.L];
   }
 
+  /** Set and constrain the pendulum length. */
   setLength(newL) {
     this.L = Math.max(0.2, Math.min(1.5, newL));
     this.lengthHistory.push(this.L);
