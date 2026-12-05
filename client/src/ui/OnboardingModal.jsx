@@ -68,7 +68,7 @@ export function OnboardingModal({ isOpen, onClose, onSelectExperiment }) {
 
         {/* Quick Selection Buttons */}
         <div className="grid grid-cols-2 gap-3">
-          <button
+          <button type="button"
             onClick={() => {
               onSelectExperiment('ohm');
               onClose();
